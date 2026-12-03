@@ -1,616 +1,316 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>Mellow Up - Portfolio | Desenvolvedor Full Stack | Laravel, Next.js, Delphi</title>
-    <meta name="description" content="Portfolio de Mellow Up - Desenvolvedor Full Stack com experiência em Laravel, FilamentPHP, Next.js, NestJS, Delphi e Oracle. Especializado em desenvolvimento de aplicações web empresariais e sistemas de rastreamento.">
-    <meta name="keywords" content="desenvolvedor, full stack, laravel, filamentphp, nextjs, nestjs, delphi, oracle, programador, software engineer, portfolio">
-    <meta name="author" content="Mellow Up">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://mellow-up.github.io/portfolio-vscode-theme/">
-    
-    <!-- Open Graph Meta Tags (Facebook, LinkedIn, etc.) -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Mellow Up - Portfolio | Desenvolvedor Full Stack">
-    <meta property="og:description" content="Portfolio de Mellow Up - Desenvolvedor Full Stack com experiência em Laravel, FilamentPHP, Next.js, NestJS, Delphi e Oracle.">
-    <meta property="og:url" content="https://mellow-up.github.io/portfolio-vscode-theme/">
-    <meta property="og:site_name" content="Mellow Up Portfolio">
-    <meta property="og:locale" content="pt_BR">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mellow Up - Portfolio | Desenvolvedor Full Stack">
-    <meta name="twitter:description" content="Portfolio de Mellow Up - Desenvolvedor Full Stack com experiência em Laravel, FilamentPHP, Next.js, NestJS, Delphi e Oracle.">
-    
-    <!-- Structured Data (JSON-LD) for better SEO -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Mellow Up",
-      "jobTitle": "Engenheiro de Software Sênior",
-      "url": "https://mellow-up.github.io/portfolio-vscode-theme/",
-      "sameAs": [
-        "https://www.linkedin.com/in/mellow-up/",
-        "https://github.com/MattMello88/"
-      ],
-      "knowsAbout": [
-        "Laravel",
-        "FilamentPHP",
-        "Next.js",
-        "NestJS",
-        "Delphi",
-        "Oracle",
-        "Python",
-        "Java",
-        "PHP",
-        "JavaScript",
-        "TypeScript"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Ribeirão Preto",
-        "addressRegion": "SP",
-        "addressCountry": "BR"
-      }
-    }
-    </script>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matheus Mello · Desenvolvedor Sênior Full Stack · Laravel, Filament e IA</title>
+<meta name="description" content="Desenvolvedor Sênior Full Stack em Ribeirão Preto. Sistemas web sob medida, automações, integrações e IA (MCP) com Laravel e FilamentPHP. Disponível para freelance e contratação.">
+<meta property="og:title" content="Matheus Mello · Sistemas sob medida, automações e IA">
+<meta property="og:description" content="15+ anos criando software para empresas. Laravel, FilamentPHP, MCP, Delphi e Oracle.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mattmello88.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0d14; --bg2:#11141f; --card:#151926; --line:#232838;
+    --text:#e7e9f0; --muted:#9aa1b5; --accent:#7c6cff; --accent2:#22d3a6;
+    --radius:16px; --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .mono{font-family:"JetBrains Mono",monospace}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,13,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;letter-spacing:-.02em}
+  .logo span{color:var(--accent)}
+  .links{display:flex;gap:28px;font-size:.92rem;color:var(--muted)}
+  .links a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#6a59ff;transform:translateY(-1px)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--muted)}
+  .btn-sm{padding:8px 16px;font-size:.85rem}
+
+  /* hero */
+  .hero{padding:96px 0 72px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-200px -200px auto auto;width:600px;height:600px;background:radial-gradient(circle,rgba(124,108,255,.22),transparent 65%);pointer-events:none}
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted);margin-bottom:28px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 4px rgba(34,211,166,.15)}
+  h1{font-size:clamp(2.3rem,5.5vw,4rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;max-width:860px}
+  h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:640px;margin:24px 0 36px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
+  .stat{border-top:1px solid var(--line);padding-top:18px}
+  .stat b{display:block;font-size:2rem;letter-spacing:-.03em}
+  .stat span{color:var(--muted);font-size:.9rem}
+
+  /* sections */
+  section{padding:88px 0;border-top:1px solid var(--line)}
+  .eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+  h2{font-size:clamp(1.8rem,3.5vw,2.5rem);letter-spacing:-.03em;line-height:1.15;margin-bottom:16px;max-width:720px}
+  .sub{color:var(--muted);max-width:640px;margin-bottom:48px}
+  .grid{display:grid;gap:20px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.2s}
+  .card:hover{border-color:#353b52;transform:translateY(-2px)}
+  .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(124,108,255,.12);font-size:1.3rem;margin-bottom:18px}
+  .card h3{font-size:1.12rem;margin-bottom:8px;letter-spacing:-.01em}
+  .card p{color:var(--muted);font-size:.95rem}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .tag{font-size:.75rem;padding:4px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
+  .proj-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:8px}
+  .kind{font-size:.72rem;color:var(--accent2);border:1px solid rgba(34,211,166,.3);padding:3px 9px;border-radius:999px;white-space:nowrap}
+  .card .more{display:inline-block;margin-top:18px;font-size:.88rem;color:var(--accent);font-weight:600}
+
+  /* steps */
+  .steps{counter-reset:s}
+  .step{counter-increment:s}
+  .step::before{content:"0" counter(s);font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:.9rem;display:block;margin-bottom:12px}
+
+  /* timeline */
+  .tl{border-left:1px solid var(--line);margin-left:6px}
+  .tl-item{position:relative;padding:0 0 36px 32px}
+  .tl-item::before{content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+  .tl-item.now::before{background:var(--accent2);border-color:var(--accent2)}
+  .tl-date{font-size:.82rem;color:var(--muted)}
+  .tl-item h3{font-size:1.05rem;margin:4px 0 2px}
+  .tl-item .org{color:var(--accent);font-size:.92rem;margin-bottom:6px}
+  .tl-item p{color:var(--muted);font-size:.93rem;max-width:680px}
+
+  /* stack */
+  .stack{display:flex;flex-wrap:wrap;gap:10px}
+  .stack span{padding:10px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:.9rem}
+  .stack-group{margin-bottom:28px}
+  .stack-group h4{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-bottom:12px;font-weight:600}
+
+  /* contact */
+  .contact{background:linear-gradient(135deg,rgba(124,108,255,.18),rgba(34,211,166,.08));border:1px solid var(--line);border-radius:24px;padding:56px;text-align:center}
+  .contact h2{margin:0 auto 14px}
+  .contact .sub{margin:0 auto 32px}
+  .contact .cta{justify-content:center}
+  footer{padding:40px 0;color:var(--muted);font-size:.85rem;text-align:center}
+
+  @media (max-width:900px){
+    .g3{grid-template-columns:1fr 1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .links{display:none}
+  }
+  @media (max-width:620px){
+    .g3,.g2{grid-template-columns:1fr}
+    .contact{padding:36px 22px}
+    .hero{padding-top:64px}
+  }
+</style>
 </head>
 <body>
-    <div class="container">
-        <!-- Botão Menu Mobile -->
-        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menu">
-            <i class="fas fa-bars"></i>
-        </button>
-        
-        <!-- Overlay para mobile -->
-        <div class="mobile-overlay" id="mobile-overlay"></div>
-        
-        <!-- Activity Bar (Barra lateral esquerda com ícones) -->
-        <aside class="activity-bar">
-            <div class="activity-icon active" data-section="explorer" title="Explorador">
-                <i class="fas fa-folder-open"></i>
-            </div>
-            <div class="activity-icon" data-section="search" title="Buscar">
-                <i class="fas fa-search"></i>
-            </div>
-            <div class="activity-icon" data-section="git" title="GitHub">
-                <i class="fab fa-github"></i>
-            </div>
-            <div class="activity-icon" data-section="extensions" title="Habilidades">
-                <i class="fas fa-puzzle-piece"></i>
-            </div>
-            <div class="activity-icon" data-section="settings" title="Configurações">
-                <i class="fas fa-cog"></i>
-            </div>
-        </aside>
 
-        <!-- Sidebar (Explorador de arquivos) -->
-        <aside class="sidebar" id="explorer-panel">
-            <button class="close-sidebar" id="close-sidebar" aria-label="Fechar menu">
-                <i class="fas fa-times"></i>
-            </button>
-            <div class="sidebar-header">
-                <div class="sidebar-title">
-                    <i class="fas fa-folder"></i>
-                    <span>EXPLORADOR</span>
-                </div>
-                <div class="sidebar-actions">
-                    <i class="fas fa-ellipsis-v"></i>
-                </div>
-            </div>
-
-                <div class="section-content">
-                    <div class="folder">
-                    <div class="folder-toggle active" data-folder="sobre-mim">
-                            <i class="fas fa-chevron-down"></i>
-                            <i class="fas fa-folder-open"></i>
-                            <span>Sobre Mim</span>
-                        </div>
-                        <div class="folder-content active">
-                            <div class="file active" data-content="about">
-                                <i class="fas fa-file-alt"></i>
-                            <span>README.md</span>
-                       </div>
-                    </div>
-                </div>
-
-                <div class="folder">
-                    <div class="folder-toggle" data-folder="projetos">
-                        <i class="fas fa-chevron-right"></i>
-                        <i class="fas fa-folder"></i>
-                            <span>Projetos</span>
-                        </div>
-                        <div class="folder-content">
-                            <div class="file" data-content="projects">
-                                <i class="fas fa-code"></i>
-                                <span>projetos.md</span>
-                            </div>
-                        <div class="file" data-content="projects-web">
-                            <i class="fas fa-globe"></i>
-                            <span>web-apps.md</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="folder">
-                    <div class="folder-toggle" data-folder="experiencia">
-                            <i class="fas fa-chevron-right"></i>
-                            <i class="fas fa-folder"></i>
-                            <span>Experiência</span>
-                        </div>
-                        <div class="folder-content">
-                            <div class="file" data-content="experience">
-                            <i class="fas fa-briefcase"></i>
-                                       <span>experiencia.md</span>
-                            </div>
-                    </div>
-                </div>
-
-                <div class="folder">
-                    <div class="folder-toggle" data-folder="ia">
-                        <i class="fas fa-chevron-right"></i>
-                        <i class="fas fa-folder"></i>
-                        <span>Inteligência Artificial</span>
-                    </div>
-                    <div class="folder-content">
-                        <div class="file" data-content="ai">
-                            <i class="fas fa-robot"></i>
-                            <span>ia.md</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="folder">
-                    <div class="folder-toggle" data-folder="contato">
-                        <i class="fas fa-chevron-right"></i>
-                        <i class="fas fa-folder"></i>
-                        <span>Contato</span>
-                    </div>
-                    <div class="folder-content">
-                        <div class="file" data-content="contact">
-                            <i class="fas fa-envelope"></i>
-                            <span>contato.md</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </aside>
-
-        <!-- Main Content (Editor central) -->
-        <main class="main-content">
-            <div class="tabs-bar">
-                <div class="tab active" data-content="about">
-                    <i class="fas fa-file-alt"></i>
-                    <span>README.md</span>
-                    <i class="fas fa-times close-tab"></i>
-                </div>
-            </div>
-
-            <div class="content-area">
-                <div class="content active" id="about-content">
-                    <div class="markdown-body">
-                        <h1>Mellow Up</h1>
-                        <p>Olá! Bem-vindo ao meu portfolio inspirado no tema <strong>Shades of Purple (Super Dark)</strong> do VSCode.</p>
-                        
-                        <!-- Estatísticas -->
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <div class="stat-number">17+</div>
-                                <div class="stat-label">Anos de Experiência</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-number">10+</div>
-                                <div class="stat-label">Linguagens Dominadas</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-number">50+</div>
-                                <div class="stat-label">Projetos Desenvolvidos</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-number">9+</div>
-                                <div class="stat-label">Anos na Empresa Atual</div>
-                            </div>
-                        </div>
-
-                        <div class="cta-buttons" style="margin: 30px 0;">
-                            <a href="#contact" class="cta-button primary">
-                                <i class="fas fa-comments"></i>
-                                Vamos Conversar
-                            </a>
-                            <a href="mailto:matheus.gnu@gmail.com?subject=Proposta de Trabalho" class="cta-button secondary">
-                                <i class="fas fa-envelope"></i>
-                                Enviar Email
-                            </a>
-                            <a href="https://wa.me/5516991838523" target="_blank" class="cta-button secondary">
-                                <i class="fab fa-whatsapp"></i>
-                                WhatsApp
-                            </a>
-                        </div>
-
-                        <h2>Sobre Mim</h2>
-                        <p>Iniciei minha trajetória na área de Tecnologia da Informação em 2007, ao ingressar no curso de Ciência da Computação, mesmo sem conhecimentos prévios. Em 2010, já possuía uma sólida formação, tendo adquirido domínio em linguagens como C++, Java, Python, PERL e PHP, com forte embasamento em Programação Orientada a Objetos (POO), incluindo os conceitos de herança, encapsulamento, abstração e polimorfismo, além da aplicação de Design Patterns como MVC, GoF, Abstract Factory e Singleton.</p>
-                        <p>Durante a formação, também desenvolvi competências em modelagem de banco de dados, bem como no uso e administração de sistemas operacionais Windows e Linux. Essa base técnica foi fundamental para minha entrada no mercado de trabalho.</p>
-                        <p>Sou apaixonado por tecnologia e estou em constante evolução, sempre atento às inovações do setor e buscando novas formas de otimizar processos e agregar valor ao negócio.</p>
-                        <p>Atualmente, aplico minha experiência no desenvolvimento de soluções empresariais, com foco na melhoria contínua de produtos, na eficiência dos processos operacionais e no alinhamento das soluções tecnológicas com os objetivos estratégicos da organização.</p>
-                        <h3>Habilidades Principais</h3>
-                        <div class="skills-grid">
-                            <div class="skills-category">
-                                <h4>Linguagens de Programação</h4>
-                                <ul>
-                                    <li>C++</li>
-                                    <li>Java</li>
-                                    <li>Python</li>
-                                    <li>PERL</li>
-                                    <li>PHP</li>
-                                    <li>Pascal</li>
-                                    <li>C# (Mobile)</li>
-                                </ul>
-                            </div>
-                            <div class="skills-category">
-                                <h4>Frameworks e Tecnologias</h4>
-                                <ul>
-                                    <li>Delphi (2009, Sydney)</li>
-                                    <li>Next.js</li>
-                                    <li>NestJS</li>
-                                    <li>Laravel</li>
-                                    <li>FilamentPHP</li>
-                                </ul>
-                            </div>
-                            <div class="skills-category">
-                                <h4>Banco de Dados</h4>
-                                <ul>
-                                    <li>Oracle/PLSQL</li>
-                                    <li>MySQL</li>
-                                    <li>MSSQL</li>
-                                </ul>
-                            </div>
-                            <div class="skills-category">
-                                <h4>Conceitos e Padrões</h4>
-                                <ul>
-                                    <li>Programação Orientada a Objetos (POO)</li>
-                                    <li>Design Patterns (MVC, GoF, Abstract Factory, Singleton)</li>
-                                    <li>Modelagem de Banco de Dados</li>
-                                </ul>
-                            </div>
-                            <div class="skills-category">
-                                <h4>Ferramentas e DevOps</h4>
-                                <ul>
-                                    <li>Git / GitLab</li>
-                                    <li>CI/CD</li>
-                                    <li>Administração de Sistemas (Windows e Linux)</li>
-                                </ul>
-                            </div>
-                            <div class="skills-category">
-                                <h4>Idiomas</h4>
-                                <ul>
-                                    <li>Espanhol - Avançado</li>
-                                    <li>Inglês - Básico a Intermediário</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content" id="projects-content">
-                    <div class="markdown-body">
-                        <h1>Projetos</h1>
-                        <h2>Principais Projetos</h2>
-                        
-                        <div class="project-card">
-                            <h3>Torre de Controle</h3>
-                            <p class="date">Janeiro de 2023 - Presente</p>
-                            <p>Sistema de rastreamento de caminhão com integração com rastreador omnilink. O projeto lida com volume muito grande de dados de posicionamento, utilizando fila com RabbitMQ para processar esse grande volume de dados de forma eficiente.</p>
-                            <p><strong>Desenvolvimento e Arquitetura:</strong> O projeto foi iniciado por mim com a criação de microserviços para ler as filas do RabbitMQ, processar os cadastros e gerar relatórios da tabela de movimentação das posições, que possui volume muito grande de dados.</p>
-                            <p>Inclui gestão dos carros no mapa em tempo real, gestão completa da viagem do início ao fim com integração da CT-e e gestão de alvo.</p>
-                            <div class="tags">
-                                <span class="tag">Next.js</span>
-                                <span class="tag">NestJS</span>
-                                <span class="tag">RabbitMQ</span>
-                                <span class="tag">Microserviços</span>
-                                <span class="tag">Rastreamento</span>
-                                <span class="tag">Integração CT-e</span>
-                                <span class="tag">Big Data</span>
-                                <span class="tag">Arquitetura Distribuída</span>
-                            </div>
-                        </div>
-
-                        <div class="project-card">
-                            <h3>GitLab CE - Migração e CI/CD</h3>
-                            <p class="date">Janeiro de 2024 - Setembro de 2024</p>
-                            <p>Migração de um ambiente antigo e liberação de release manual para um ambiente novo em gestão de projeto, controle e versão (Git) e esteira CI/CD para teste/release automático. Associado à Painel Fiscal Consultoria Ltda.</p>
-                            <div class="tags">
-                                <span class="tag">Git</span>
-                                <span class="tag">GitLab</span>
-                                <span class="tag">CI/CD</span>
-                                <span class="tag">DevOps</span>
-                                <span class="tag">Gestão de Projeto</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content" id="projects-web-content">
-                    <div class="markdown-body">
-                        <h1>Web Applications</h1>
-                        <p>Estou focado em desenvolver aplicações web apps em Laravel com foco na agilidade utilizando FilamentPHP. Esta abordagem permite criar interfaces administrativas modernas e funcionais de forma rápida e eficiente.</p>
-                        <h2>Foco Tecnológico</h2>
-                        <p>Utilizo <strong>Laravel</strong> como framework backend principal e <strong>FilamentPHP</strong> para acelerar o desenvolvimento de painéis administrativos e aplicações web empresariais, focando sempre na agilidade e qualidade do código.</p>
-                        <h2>Recursos Principais</h2>
-                        <ul>
-                            <li>Desenvolvimento ágil com Laravel e FilamentPHP</li>
-                            <li>Painéis administrativos modernos e funcionais</li>
-                            <li>Design responsivo</li>
-                            <li>Performance otimizada</li>
-                            <li>Experiência do usuário excepcional</li>
-                            <li>CRUDs rápidos e eficientes</li>
-                            <li>Integração fácil com banco de dados</li>
-                        </ul>
-                        <div class="tags" style="margin-top: 20px;">
-                            <span class="tag">Laravel</span>
-                            <span class="tag">FilamentPHP</span>
-                            <span class="tag">PHP</span>
-                            <span class="tag">Web Apps</span>
-                            <span class="tag">Admin Panel</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content" id="experience-content">
-                    <div class="markdown-body">
-                        <h1>Experiência Profissional</h1>
-                        
-                        <div class="experience-item">
-                            <h2>Engenheiro de Software Sênior / Analista Programador Sênior</h2>
-                            <p class="company">Grupo Painel Fiscal - Bolsa Nacional ICMS</p>
-                            <p class="date">Fevereiro de 2016 - Presente · 9 anos 10 meses</p>
-                            <p>Ribeirão Preto, São Paulo, Brasil · Presencial</p>
-                            <p>Desenvolvimento de soluções empresariais utilizando Delphi Sydney, ORACLE/PLSQL, Pascal e Next.js. Trabalhando com foco na melhoria contínua de produtos e eficiência dos processos operacionais.</p>
-                            <div class="tags">
-                                <span class="tag">Delphi</span>
-                                <span class="tag">Oracle/PLSQL</span>
-                                <span class="tag">Pascal</span>
-                                <span class="tag">Next.js</span>
-                            </div>
-                        </div>
-
-                        <div class="experience-item">
-                            <h2>Analista de Sistema</h2>
-                            <p class="company">SYSPEC LTD</p>
-                            <p class="date">Junho de 2013 - Janeiro de 2016 · 2 anos 8 meses</p>
-                            <p>Ribeirão Preto, São Paulo</p>
-                        </div>
-
-                        <div class="experience-item">
-                            <h2>Analista de Sistema</h2>
-                            <p class="company">Biosalc, Sistemas y Soluciones</p>
-                            <p class="date">Fevereiro de 2011 - Maio de 2013 · 2 anos 4 meses</p>
-                            <p>Ribeirão e Região, Brasil</p>
-                            <p>Trabalhando com programação utilizando Delphi 2009 e C# Mobile, além de Banco de Dados Oracle e MSSQL.</p>
-                            <div class="tags">
-                                <span class="tag">Delphi 2009</span>
-                                <span class="tag">C# Mobile</span>
-                                <span class="tag">Oracle</span>
-                                <span class="tag">MSSQL</span>
-                            </div>
-                        </div>
-
-                        <div class="experience-item">
-                            <h2>Assistente Administrativo / Escriturário</h2>
-                            <p class="company">Dux Cobranças Ltda</p>
-                            <p class="date">Fevereiro de 2009 - Janeiro de 2011 · 2 anos</p>
-                            <p>Ribeirão e Região, Brasil</p>
-                        </div>
-
-                        <div class="experience-item">
-                            <h2>Escriturário</h2>
-                            <p class="company">Banco do Brasil</p>
-                            <p class="date">Março de 2008 - Julho de 2008 · 5 meses</p>
-                            <p>Pontal - SP</p>
-                            <p>Contrato temporário, atividade de atendimento de pessoa física.</p>
-                        </div>
-
-                        <h2>Formação Acadêmica</h2>
-                        <div class="experience-item">
-                            <h2>Graduação em Ciência da Computação</h2>
-                            <p class="company">Centro Universitário Barão de Mauá</p>
-                            <p class="date">2007 - 2010</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content" id="ai-content">
-                    <div class="markdown-body">
-                        <h1>Inteligência Artificial no Desenvolvimento</h1>
-                        <p>Utilizo Inteligência Artificial como copiloto no desenvolvimento de software, aproveitando ferramentas modernas para acelerar e melhorar a qualidade do código.</p>
-                        
-                        <h2>Ferramentas Utilizadas</h2>
-                        <div class="project-card">
-                            <h3>Cursor</h3>
-                            <p>Editor de código com IA integrada que utilizo como principal ferramenta de desenvolvimento. Permite assistência contextual durante a escrita de código.</p>
-                        </div>
-                        <div class="project-card">
-                            <h3>OpenAI</h3>
-                            <p>Utilizo modelos da OpenAI (GPT) para análise de código, geração de documentação, revisão de lógica e sugestões de melhorias.</p>
-                        </div>
-                        <div class="project-card">
-                            <h3>Manus</h3>
-                            <p>Ferramenta adicional de IA que complementa o fluxo de trabalho, auxiliando em tarefas específicas de desenvolvimento.</p>
-                        </div>
-
-                        <h2>Abordagem e Metodologia</h2>
-                        <p>Minha abordagem com IA no desenvolvimento segue princípios cuidadosos e estruturados:</p>
-                        
-                        <h3>Uso como Copiloto</h3>
-                        <p>A IA atua como assistente durante o desenvolvimento, sugerindo código, identificando possíveis problemas e oferecendo alternativas, mas sempre mantendo o controle e a decisão final comigo.</p>
-
-                        <h3>Documentação e Regras</h3>
-                        <ul>
-                            <li><strong>Documentação clara:</strong> Sempre documento o contexto e requisitos para que a IA possa oferecer sugestões mais precisas</li>
-                            <li><strong>Regras de uso:</strong> Estabeleço regras e padrões específicos para garantir que o código gerado siga os padrões do projeto</li>
-                            <li><strong>Contexto detalhado:</strong> Forneço contexto completo sobre a arquitetura, padrões e requisitos do projeto</li>
-                        </ul>
-
-                        <h3>Análise e Validação</h3>
-                        <div class="experience-item">
-                            <h3>Princípios de Uso Responsável</h3>
-                            <ul>
-                                <li><strong>Análise crítica:</strong> Sempre analiso cuidadosamente o resultado gerado pela IA antes de implementar</li>
-                                <li><strong>Validação da solicitação:</strong> Verifico se o código gerado realmente atende à solicitação original</li>
-                                <li><strong>Revisão de lógica:</strong> Reviso a lógica, estrutura e segurança do código gerado</li>
-                                <li><strong>Testes:</strong> Testo todas as funcionalidades geradas para garantir que funcionam corretamente</li>
-                            </ul>
-                        </div>
-
-                        <h3>Desenvolvimento Incremental</h3>
-                        <p><strong>Pedaço por pedaço, não grandes blocos:</strong></p>
-                        <p>Acredito firmemente que a melhor abordagem é trabalhar de forma incremental:</p>
-                        <ul>
-                            <li><strong>Pequenas iterações:</strong> Solicito funcionalidades pequenas e específicas, facilitando a análise e validação</li>
-                            <li><strong>Melhor compreensão:</strong> Código em pequenas partes é mais fácil de entender, revisar e manter</li>
-                            <li><strong>Menor risco:</strong> Reduz a chance de erros e facilita a identificação de problemas</li>
-                            <li><strong>Controle de qualidade:</strong> Cada pedaço pode ser validado independentemente antes de seguir para o próximo</li>
-                        </ul>
-
-                        <h2>Benefícios desta Abordagem</h2>
-                        <div class="tags" style="margin-top: 20px;">
-                            <span class="tag">Desenvolvimento Ágil</span>
-                            <span class="tag">Qualidade de Código</span>
-                            <span class="tag">Aprendizado Contínuo</span>
-                            <span class="tag">Uso Responsável de IA</span>
-                            <span class="tag">Desenvolvimento Incremental</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content" id="certifications-content">
-                    <div class="markdown-body">
-                        <h1>Certificações e Cursos</h1>
-                        <p>Cursos e certificações que complementam minha formação técnica:</p>
-                        
-                        <div class="project-card">
-                            <h3>Delphi XE10 Berlin - Criação APP</h3>
-                            <p>Curso focado no desenvolvimento de aplicativos móveis utilizando Delphi XE10 Berlin.</p>
-                            <div class="tags">
-                                <span class="tag">Delphi</span>
-                                <span class="tag">Mobile</span>
-                                <span class="tag">App Development</span>
-                            </div>
-                        </div>
-
-                        <div class="project-card">
-                            <h3>Delphi XE10 Berlin - Datasnap</h3>
-                            <p>Curso sobre desenvolvimento de aplicações distribuídas usando DataSnap no Delphi XE10 Berlin.</p>
-                            <div class="tags">
-                                <span class="tag">Delphi</span>
-                                <span class="tag">DataSnap</span>
-                                <span class="tag">Arquitetura Distribuída</span>
-                            </div>
-                        </div>
-
-                        <div class="project-card">
-                            <h3>Graduação em Ciência da Computação</h3>
-                            <p>Centro Universitário Barão de Mauá (2007 - 2010)</p>
-                            <p>Formação acadêmica completa com foco em fundamentos de programação, algoritmos, estruturas de dados, engenharia de software e sistemas distribuídos.</p>
-                            <div class="tags">
-                                <span class="tag">Graduação</span>
-                                <span class="tag">Ciência da Computação</span>
-                            </div>
-                        </div>
-
-                        <h2>Idiomas</h2>
-                        <div class="experience-item">
-                            <h3>Espanhol</h3>
-                            <p>Nível: <strong>Avançado</strong></p>
-                            <p>Comunicação fluente em ambiente profissional e técnico.</p>
-                        </div>
-                        <div class="experience-item">
-                            <h3>Inglês</h3>
-                            <p>Nível: <strong>Básico a Intermediário</strong></p>
-                            <p>Capacidade de leitura de documentação técnica e comunicação em contextos profissionais.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content" id="contact-content">
-                    <div class="markdown-body">
-                        <h1>Contato</h1>
-                        <p>Entre em contato comigo através dos canais abaixo. Estou sempre aberto a novas oportunidades e projetos interessantes!</p>
-                        <div class="contact-links">
-                            <a href="https://github.com/MattMello88/" target="_blank" class="contact-link">
-                                <i class="fab fa-github"></i>
-                                <span>GitHub</span>
-                            </a>
-                            <a href="https://www.linkedin.com/in/mellow-up/" target="_blank" class="contact-link">
-                                <i class="fab fa-linkedin"></i>
-                                <span>LinkedIn</span>
-                            </a>
-                            <a href="mailto:matheus.gnu@gmail.com" class="contact-link">
-                                <i class="fas fa-envelope"></i>
-                                <span>Email</span>
-                            </a>
-                            <a href="https://wa.me/5516991838523" target="_blank" class="contact-link">
-                                <i class="fab fa-whatsapp"></i>
-                                <span>WhatsApp</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </main>
-
-        <!-- Chat Panel (Painel direito) -->
-        <aside class="chat-panel">
-            <div class="chat-header">
-                <span>CHAT</span>
-            </div>
-            <div class="chat-content">
-                <div class="chat-welcome">
-                    <h2>Criar com modo agente.</h2>
-                    <p>As respostas da IA podem estar incorretas.</p>
-                    <button class="chat-action-button">
-                        Gerar instruções para integrar a IA à base de código.
-                    </button>
-                </div>
-                <div class="chat-messages" id="chat-messages">
-                    <!-- Mensagens aparecerão aqui -->
-                </div>
-            </div>
-            <div class="chat-input-area">
-                <div class="chat-input-wrapper">
-                    <input type="text" 
-                           id="chat-input" 
-                           placeholder="Adicionar contexto..." 
-                           class="chat-input">
-                    <div class="chat-controls">
-                        <button class="chat-control-btn" title="Adicionar contexto">
-                            <i class="fas fa-hashtag"></i>
-                        </button>
-                        <button class="chat-control-btn" title="Extensões">
-                            <i class="fas fa-at"></i>
-                        </button>
-                        <select class="chat-mode-select">
-                            <option>Agent</option>
-                            <option>Auto</option>
-                        </select>
-                        <button class="chat-send-btn" id="chat-send">
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </aside>
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">matheus<span>.</span>mello</a>
+    <div class="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#stack">Stack</a>
     </div>
+    <a href="https://wa.me/5516991838523?text=Ol%C3%A1%20Matheus%2C%20vim%20pelo%20seu%20portf%C3%B3lio" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Fale comigo</a>
+  </div>
+</nav>
 
-    <script src="js/script.js"></script>
+<header class="hero">
+  <div class="wrap">
+    <div class="badge"><span class="dot"></span> Disponível para freelance, consultoria e contratação</div>
+    <h1>Sistemas sob medida que <em>organizam e automatizam</em> o seu negócio.</h1>
+    <p class="lead">Sou Matheus Mello, desenvolvedor sênior full stack com mais de 15 anos de experiência. Crio painéis, portais, integrações e soluções com IA em Laravel e FilamentPHP, do escopo ao deploy.</p>
+    <div class="cta">
+      <a href="https://wa.me/5516991838523?text=Ol%C3%A1%20Matheus%2C%20quero%20conversar%20sobre%20um%20projeto" class="btn btn-primary" target="_blank" rel="noopener">💬 Conversar no WhatsApp</a>
+      <a href="#projetos" class="btn btn-ghost">Ver projetos →</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>15+</b><span>anos desenvolvendo software</span></div>
+      <div class="stat"><b>50+</b><span>projetos entregues</span></div>
+      <div class="stat"><b>3</b><span>SaaS próprios em produção</span></div>
+      <div class="stat"><b>100%</b><span>remoto, todo o Brasil</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="servicos">
+  <div class="wrap">
+    <p class="eyebrow">Serviços</p>
+    <h2>Como posso ajudar a sua empresa</h2>
+    <p class="sub">Do controle que hoje vive em planilhas até integrações complexas e sistemas legados.</p>
+    <div class="grid g3">
+      <div class="card">
+        <div class="icon">🧩</div>
+        <h3>Sistemas web sob medida</h3>
+        <p>Painéis administrativos, CRMs, portais de cliente e ERPs enxutos, feitos rápido com Laravel e FilamentPHP e fáceis de evoluir.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔗</div>
+        <h3>Automações e integrações</h3>
+        <p>WhatsApp Cloud API, Stripe, Meta Ads, NF-e e CT-e, filas e processamento de alto volume para tirar o trabalho manual do seu time.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>IA aplicada ao negócio</h3>
+        <p>Servidores MCP que deixam o Claude e outros assistentes operarem o seu sistema, além de agentes, transcrição e geração de conteúdo.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏛️</div>
+        <h3>Legado Delphi e Oracle</h3>
+        <p>Mais de uma década com Delphi e Oracle/PLSQL para manter, integrar com APIs modernas ou migrar com segurança.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>MVP e SaaS</h3>
+        <p>Da ideia ao produto no ar: multi-tenant, planos e cobrança recorrente, deploy e monitoramento.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚙️</div>
+        <h3>DevOps e CI/CD</h3>
+        <p>Migração para Git, esteiras de teste e release automático, servidores e filas configurados para produção.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <p class="eyebrow">Projetos</p>
+    <h2>Produtos próprios e trabalhos em destaque</h2>
+    <p class="sub">Uma amostra do que construo hoje, de SaaS próprios a sistemas críticos para clientes.</p>
+    <div class="grid g2">
+      <div class="card">
+        <div class="proj-head"><h3>MCPages</h3><span class="kind">SaaS próprio</span></div>
+        <p>Plataforma multi-tenant em que a IA cria, edita e publica landing pages pelo protocolo MCP, com catálogo de produtos, formulários, domínio próprio e análise de visitas.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">Filament</span><span class="tag">MCP</span><span class="tag">Stripe</span><span class="tag">Redis</span></div>
+        <a class="more" href="https://mcpages.com.br" target="_blank" rel="noopener">mcpages.com.br →</a>
+      </div>
+      <div class="card">
+        <div class="proj-head"><h3>Mellow App</h3><span class="kind">SaaS próprio</span></div>
+        <p>Suíte de gestão modular para empresas de qualquer setor, com financeiro, CRM, portal do cliente e RH num só lugar, e MCP em todos os módulos.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">Filament</span><span class="tag">PostgreSQL</span><span class="tag">MCP</span></div>
+        <a class="more" href="https://mellowup.com.br" target="_blank" rel="noopener">mellowup.com.br →</a>
+      </div>
+      <div class="card">
+        <div class="proj-head"><h3>Torre de Controle</h3><span class="kind">Cliente</span></div>
+        <p>Rastreamento de frota em tempo real integrado à Omnilink. Microsserviços processam um grande volume de posições via RabbitMQ, com gestão de viagem completa e integração de CT-e.</p>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">NestJS</span><span class="tag">RabbitMQ</span><span class="tag">Microsserviços</span></div>
+      </div>
+      <div class="card">
+        <div class="proj-head"><h3>Ouvidor</h3><span class="kind">Open source</span></div>
+        <p>App para Windows que grava e transcreve reuniões do Teams localmente com Whisper e gera automaticamente a lista de tarefas.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Whisper</span><span class="tag">IA local</span></div>
+        <a class="more" href="https://github.com/MattMello88/ouvidor" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </div>
+      <div class="card">
+        <div class="proj-head"><h3>GitLab CE: migração e CI/CD</h3><span class="kind">Cliente</span></div>
+        <p>Migração de um ambiente com release manual para GitLab, com controle de versão, gestão de projeto e esteira de teste e release automático.</p>
+        <div class="tags"><span class="tag">GitLab</span><span class="tag">CI/CD</span><span class="tag">DevOps</span></div>
+      </div>
+      <div class="card">
+        <div class="proj-head"><h3>grok-mcp</h3><span class="kind">Open source</span></div>
+        <p>Servidor MCP que conecta o Grok a assistentes de IA como o Claude, para usar o modelo como ferramenta.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span></div>
+        <a class="more" href="https://github.com/MattMello88/grok-mcp" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="processo">
+  <div class="wrap">
+    <p class="eyebrow">Processo</p>
+    <h2>Como eu trabalho</h2>
+    <p class="sub">Entregas pequenas, escopo claro e você acompanhando cada etapa.</p>
+    <div class="grid g3 steps" style="grid-template-columns:repeat(4,1fr)">
+      <div class="card step"><h3>Conversa</h3><p>Entendo o problema do negócio antes de falar de tecnologia.</p></div>
+      <div class="card step"><h3>Especificação</h3><p>Escopo escrito e aprovado (SDD), sem surpresas no meio do caminho.</p></div>
+      <div class="card step"><h3>Desenvolvimento</h3><p>Entregas incrementais com IA como copiloto e revisão humana em todo o código.</p></div>
+      <div class="card step"><h3>Entrega e suporte</h3><p>Deploy, documentação e acompanhamento depois do go-live.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="wrap">
+    <p class="eyebrow">Experiência</p>
+    <h2>Trajetória</h2>
+    <p class="sub">Formado em Ciência da Computação, com carreira construída em sistemas empresariais e fiscais.</p>
+    <div class="tl">
+      <div class="tl-item now">
+        <div class="tl-date">Atual</div>
+        <h3>Fundador e desenvolvedor</h3>
+        <div class="org">MellowUP</div>
+        <p>Sistemas sob medida, automações e integrações para clientes, além dos SaaS próprios MCPages e Mellow App.</p>
+      </div>
+      <div class="tl-item now">
+        <div class="tl-date">Fev 2016 – atual</div>
+        <h3>Engenheiro de Software Sênior / Analista Programador Sênior</h3>
+        <div class="org">Empresa de soluções fiscais e tributárias · Ribeirão Preto</div>
+        <p>Soluções empresariais e fiscais com Delphi Sydney, Oracle/PLSQL e Next.js. Liderou a Torre de Controle e a migração para GitLab com CI/CD.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Jun 2013 – Jan 2016</div>
+        <h3>Analista de Sistemas</h3>
+        <div class="org">SYSPEC</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Fev 2011 – Mai 2013</div>
+        <h3>Analista de Sistemas</h3>
+        <div class="org">Biosalc, Sistemas y Soluciones</div>
+        <p>Delphi 2009 e C# Mobile com bancos Oracle e MSSQL.</p>
+      </div>
+      <div class="tl-item" style="padding-bottom:0">
+        <div class="tl-date">2007 – 2010</div>
+        <h3>Bacharelado em Ciência da Computação</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <p class="eyebrow">Stack</p>
+    <h2>Ferramentas do dia a dia</h2>
+    <p class="sub">Escolho a ferramenta oficial e mais simples que resolve bem o problema.</p>
+    <div class="stack-group"><h4>Back-end</h4><div class="stack"><span>PHP</span><span>Laravel</span><span>NestJS</span><span>Python</span><span>Delphi</span></div></div>
+    <div class="stack-group"><h4>Front-end e painéis</h4><div class="stack"><span>FilamentPHP</span><span>Livewire</span><span>Vue / Nuxt</span><span>Next.js</span><span>Alpine.js</span><span>Tailwind</span></div></div>
+    <div class="stack-group"><h4>Dados e infraestrutura</h4><div class="stack"><span>PostgreSQL</span><span>MySQL</span><span>Oracle/PLSQL</span><span>MSSQL</span><span>Redis</span><span>RabbitMQ</span><span>Git / GitLab CI</span><span>Linux</span></div></div>
+    <div class="stack-group" style="margin-bottom:0"><h4>IA</h4><div class="stack"><span>MCP</span><span>Claude</span><span>Laravel AI SDK</span><span>Whisper</span></div></div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="contact">
+      <p class="eyebrow">Contato</p>
+      <h2>Tem um projeto ou uma vaga em mente?</h2>
+      <p class="sub">Me conte o que você precisa. Respondo rápido e sem compromisso.</p>
+      <div class="cta">
+        <a href="https://wa.me/5516991838523?text=Ol%C3%A1%20Matheus%2C%20quero%20conversar%20sobre%20um%20projeto" class="btn btn-primary" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a href="mailto:matheus.gnu@gmail.com?subject=Proposta%20de%20projeto" class="btn btn-ghost">✉️ matheus.gnu@gmail.com</a>
+        <a href="https://www.linkedin.com/in/matheus-mello-4a717964/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/MattMello88" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Matheus Mello · MellowUP · Ribeirão Preto, SP</div>
+</footer>
+
 </body>
 </html>
